@@ -2,19 +2,19 @@
 
 GraphSense is built on scalable and distributed cluster technology and therefore requires a number of software components. They must be setup and/or executed in the following order (see the corresponding README files):
 
-    [btc-client](https://github.com/graphsense/btc-client), [bch-client](https://github.com/graphsense/bch-client), [ltc-client](https://github.com/graphsense/ltc-client), [zec-client](https://github.com/graphsense/zec-client): docker containers encapsulating the most-recent cryptocurrency client versions
+* [btc-client](https://github.com/graphsense/btc-client), [bch-client](https://github.com/graphsense/bch-client), [ltc-client](https://github.com/graphsense/ltc-client), [zec-client](https://github.com/graphsense/zec-client): docker containers encapsulating the most-recent cryptocurrency client versions
 
-    [graphsense-blocksci](https://github.com/graphsense/graphsense-blocksci): a dockerized component to synchronize BlockSci data to Apache Cassandra
+* [graphsense-blocksci](https://github.com/graphsense/graphsense-blocksci): a dockerized component to synchronize BlockSci data to Apache Cassandra
 
-    [graphsense-clustering](https://github.com/graphsense/graphsense-clustering): a library implementing cryptocurrency clustering heuristics
+* [graphsense-clustering](https://github.com/graphsense/graphsense-clustering): a library implementing cryptocurrency clustering heuristics
 
-    [graphsense-tagpacks](https://github.com/graphsense/graphsense-tagpacks): a data structure for collecting cryptocurrency attribution tags with associated provenance and categorization metadata
+* [graphsense-tagpacks](https://github.com/graphsense/graphsense-tagpacks): a data structure for collecting cryptocurrency attribution tags with associated provenance and categorization metadata
 
-    [graphsense-transformation](https://github.com/graphsense/graphsense-transformation): an Apache Spark ETL pipeline for computing statistics and network representations from raw blockchain data stored in Cassandra
+* [graphsense-transformation](https://github.com/graphsense/graphsense-transformation): an Apache Spark ETL pipeline for computing statistics and network representations from raw blockchain data stored in Cassandra
 
-    [graphsense-REST](https://github.com/graphsense/graphsense-rest): an API for retrieving data from the underlying Cassandra store
+* [graphsense-REST](https://github.com/graphsense/graphsense-rest): an API for retrieving data from the underlying Cassandra store
 
-    [graphsense-dashboard](https://github.com/graphsense/graphsense-dashboard): a user-interface allowing search, inspection, and traversal of cryptocurrency entities
+* [graphsense-dashboard](https://github.com/graphsense/graphsense-dashboard): a user-interface allowing search, inspection, and traversal of cryptocurrency entities
 
 # What are the hardware requirements for GraphSense?
 
