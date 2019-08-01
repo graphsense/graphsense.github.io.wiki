@@ -18,7 +18,7 @@ GraphSense is built on scalable and distributed cluster technology and therefore
 
 # What are the hardware requirements for GraphSense?
 
-In production environment we use a Apache Spark/Cassandra cluster with the following Hardware components:
+In out production environment we use a Apache Spark/Cassandra cluster with the following Hardware components:
 * master node: DELL PowerEdge R740, 2×Intel Xeon 2.60GHz (14 cores), 320 GB RAM, 3×4TB HDD (Raid 5), 2×512GB SSD (Raid 0)
 * 8 worker nodes: Supermicro 815TQC-R501WB, 2×Intel Xeon 1.7 GHz (6 cores), 256GB RAM, 4TB HDD, 2×2TB SSD
 
