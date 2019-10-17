@@ -6,9 +6,9 @@ GraphSense is built on scalable and distributed cluster technology and therefore
 
 * [graphsense-blocksci](https://github.com/graphsense/graphsense-blocksci): a dockerized component to synchronize BlockSci data to Apache Cassandra
 
-* [graphsense-clustering](https://github.com/graphsense/graphsense-clustering): a library implementing cryptocurrency clustering heuristics
-
 * [graphsense-tagpacks](https://github.com/graphsense/graphsense-tagpacks): a data structure for collecting cryptocurrency attribution tags with associated provenance and categorization metadata
+
+* [graphsense-clustering](https://github.com/graphsense/graphsense-clustering): a library implementing cryptocurrency clustering heuristics
 
 * [graphsense-transformation](https://github.com/graphsense/graphsense-transformation): an Apache Spark ETL pipeline for computing statistics and network representations from raw blockchain data stored in Cassandra
 
